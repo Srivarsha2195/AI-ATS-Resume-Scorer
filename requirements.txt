@@ -1,0 +1,6 @@
+flask
+groq
+python-dotenv
+pdfplumber
+python-docx
+python-telegram-bot
